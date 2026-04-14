@@ -10,8 +10,11 @@ ALBANIAN_FREQUENCIES = {
 
 
 def split_ciphertext(ciphertext, key_length):
-    # Krijon L stringje boshe dhe i mbush duke kërcyer me hapa 'key_length'
-    pass
+    groups = [""] * key_length
+    for i, char in enumerate(ciphertext):
+        group_index = i % key_length
+        groups[group_index] += char
+    return groups
 
 
 def calculate_chi_square(text_block, shift):
