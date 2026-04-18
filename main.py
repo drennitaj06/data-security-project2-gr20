@@ -5,6 +5,7 @@ from analiza import gjej_celesin
 
 
 def main():
+
     print("Duke filluar sulmin ndaj Vigenère cipher (shqip)...")
     ciphertext_raw = lexo_file("data/ciphertext.txt")
     corpus_raw = lexo_file("data/korpus_shqip.txt")
@@ -26,7 +27,7 @@ def main():
     
     
     try:
-        gjatesia_celesit = int(input("\n🔑 Shkruaj gjatësinë e çelësit: ").strip())
+        gjatesia_celesit = int(input("\n Shkruaj gjatësinë e çelësit: ").strip())
         if gjatesia_celesit <= 0:
             raise ValueError
     except ValueError:
@@ -51,5 +52,10 @@ def main():
     print("\n Rezultati u ruajt në results/decrypted.txt")
     print(" Sulmi përfundoi me sukses!")
     
+
+    print(" Duke filluar sulmin ndaj Vigenère cipher (shqip)...")
+
+
+
 if __name__ == "__main__":
     main()
