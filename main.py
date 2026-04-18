@@ -30,27 +30,26 @@ def main():
         if gjatesia_celesit <= 0:
             raise ValueError
     except ValueError:
-        print("❌ Jep një numër të vlefshëm pozitiv.")
+        print(" Jep një numër të vlefshëm pozitiv.")
         return
 
     if gjatesia_celesit > len(ciphertext_clean):
-        print("❌ Gjatësia e çelësit është më e madhe se teksti.")
+        print(" Gjatësia e çelësit është më e madhe se teksti.")
         return
 
     modeli = nderto_modelin_frekuencor(corpus_raw, smoothing=1.0)
     
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
+    celesi = gjej_celesin(ciphertext_clean, gjatesia_celesit, modeli, top_n=3)
+    print("\n Çelësi i gjetur është:", celesi)
 
+    plaintext = dekripto(ciphertext_raw, celesi)
 
+    print("\n Teksti i dekriptuar:")
+    print(plaintext)
+
+    shkruaj_file("results/decrypted.txt", plaintext)
+    print("\n Rezultati u ruajt në results/decrypted.txt")
+    print(" Sulmi përfundoi me sukses!")
+    
 if __name__ == "__main__":
     main()
