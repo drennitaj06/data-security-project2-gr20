@@ -8,6 +8,10 @@ COMMON_BIGRAMS = {
     "NE", "TE", "ME", "SE", "KE", "KA", "RA", "RE"
 }
 
+COMMON_TRIGRAMS = {
+    "DHE", "NJE", "PER", "SHQ"
+}
+
 
 def _score_shift(segment, expected_probs, shift):
     if not segment:
@@ -40,6 +44,10 @@ def _score_shift(segment, expected_probs, shift):
     for i in range(len(s) - 1):
         if s[i:i+2] in COMMON_BIGRAMS:
             bonus -= 0.3
+
+    for i in range(len(s) - 2):
+        if s[i:i+3] in COMMON_TRIGRAMS:
+            bonus -= 0.7
 
     return nll + 0.1 * chi2 + bonus
 
