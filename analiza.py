@@ -4,6 +4,11 @@ from itertools import product
 from vigenere import ALPHABET, pastro_tekstin, dekripto
 
 
+COMMON_BIGRAMS = {
+    "NE", "TE", "ME", "SE", "KE", "KA", "RA", "RE"
+}
+
+
 def _score_shift(segment, expected_probs, shift):
     if not segment:
         return float("inf")
@@ -29,15 +34,18 @@ def _score_shift(segment, expected_probs, shift):
         if e > 0:
             chi2 += ((o - e) ** 2) / e
 
-    return nll + 0.1 * chi2
+    bonus = 0.0
+    s = "".join(decrypted)
+
+    for i in range(len(s) - 1):
+        if s[i:i+2] in COMMON_BIGRAMS:
+            bonus -= 0.3
+
+    return nll + 0.1 * chi2 + bonus
 
 
 def gjej_top_shifts(segment, expected_probs, top_n=3):
-    scores = []
-    for shift in range(26):
-        score = _score_shift(segment, expected_probs, shift)
-        scores.append((shift, score))
-
+    scores = [(shift, _score_shift(segment, expected_probs, shift)) for shift in range(26)]
     scores.sort(key=lambda x: x[1])
     return [s[0] for s in scores[:top_n]]
 
