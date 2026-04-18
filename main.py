@@ -5,7 +5,38 @@ from analiza import gjej_celesin
 
 
 def main():
-    print("🔐 Duke filluar sulmin ndaj Vigenère cipher (shqip)...")
+    print("Duke filluar sulmin ndaj Vigenère cipher (shqip)...")
+    ciphertext_raw = lexo_file("data/ciphertext.txt")
+    corpus_raw = lexo_file("data/korpus_shqip.txt")
+
+    if not ciphertext_raw.strip():
+        print("data/ciphertext.txt është bosh.")
+        return
+
+    if not corpus_raw.strip():
+        print("data/korpus_shqip.txt është bosh.")
+        return
+
+    ciphertext_clean = pastro_tekstin(ciphertext_raw)
+    if not ciphertext_clean:
+        print("Ciphertext-i nuk ka shkronja të vlefshme.")
+        return
+
+    print("\n Teksti i enkriptuar u lexua dhe u pastrua me sukses!")
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
 
 
 if __name__ == "__main__":
