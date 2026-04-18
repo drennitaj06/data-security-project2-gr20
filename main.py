@@ -25,6 +25,19 @@ def main():
     print("\n Teksti i enkriptuar u lexua dhe u pastrua me sukses!")
     
     
+    try:
+        gjatesia_celesit = int(input("\n🔑 Shkruaj gjatësinë e çelësit: ").strip())
+        if gjatesia_celesit <= 0:
+            raise ValueError
+    except ValueError:
+        print("❌ Jep një numër të vlefshëm pozitiv.")
+        return
+
+    if gjatesia_celesit > len(ciphertext_clean):
+        print("❌ Gjatësia e çelësit është më e madhe se teksti.")
+        return
+
+    modeli = nderto_modelin_frekuencor(corpus_raw, smoothing=1.0)
     
     
     
