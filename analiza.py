@@ -1,3 +1,4 @@
+from collections import Counter
 from math import log
 from itertools import product
 from vigenere import ALPHABET, pastro_tekstin, dekripto
@@ -13,12 +14,22 @@ def _score_shift(segment, expected_probs, shift):
         plain = ALPHABET[(idx - shift) % 26]
         decrypted.append(plain)
 
-    score = 0.0
+    nll = 0.0
     for ch in decrypted:
         p = expected_probs.get(ch, 1e-12)
-        score -= log(p)
+        nll -= log(p)
 
-    return score
+    counts = Counter(decrypted)
+    n = len(decrypted)
+    chi2 = 0.0
+
+    for ch in ALPHABET:
+        o = counts.get(ch, 0)
+        e = expected_probs.get(ch, 0.0) * n
+        if e > 0:
+            chi2 += ((o - e) ** 2) / e
+
+    return nll + 0.1 * chi2
 
 
 def gjej_top_shifts(segment, expected_probs, top_n=3):
