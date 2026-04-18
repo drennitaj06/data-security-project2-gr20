@@ -13,6 +13,16 @@ COMMON_TRIGRAMS = {
 }
 
 
+def score_plaintext(text, expected_probs):
+    cleaned = pastro_tekstin(text)
+
+    nll = 0.0
+    for ch in cleaned:
+        nll -= log(expected_probs.get(ch, 1e-12))
+
+    return nll
+
+
 def _score_shift(segment, expected_probs, shift):
     if not segment:
         return float("inf")
@@ -71,7 +81,7 @@ def gjej_celesin(ciphertext, gjatesia_celesit, expected_probs):
         key = "".join(ALPHABET[s] for s in shifts)
         plaintext = dekripto(ciphertext, key)
 
-        score = sum(-log(expected_probs.get(ch, 1e-12)) for ch in plaintext)
+        score = score_plaintext(plaintext, expected_probs)
 
         if score < best_score:
             best_score = score
