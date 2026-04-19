@@ -9,3 +9,8 @@ ALBANIAN_FREQUENCIES = {
     'F': 0.011, 'Q': 0.010, 'C': 0.008, 'Y': 0.006, 'Z': 0.006,
     'X': 0.001
 }
+def split_ciphertext(ciphertext, key_length):
+    groups = [""] * key_length
+    for i, char in enumerate(ciphertext):
+        groups[i % key_length] += char
+    return groups
