@@ -30,6 +30,36 @@ def main():
     if not plaintext.strip():
         print(" Plaintext-i është bosh.")
         return
+    
+    
+    
+    print("\nZgjedh mënyrën e çelësit:")
+    print("1) Shkruaje çelësin manualisht")
+    print("2) Gjenero çelës random me gjatësi të caktuar")
 
+    key_mode = input("Zgjedhja jote: ").strip()
+
+    if key_mode == "1":
+        key = input("Shkruaj çelësin: ").strip()
+        if not key:
+            print("Çelësi nuk mund të jetë bosh.")
+            return
+
+    elif key_mode == "2":
+        try:
+            length = int(input("Shkruaj gjatësinë e çelësit: ").strip())
+            if length <= 0:
+                raise ValueError
+        except ValueError:
+            print("Jep një numër të vlefshëm pozitiv.")
+            return
+        key = gjenero_celes_te_rastesishem(length)
+        print("🔑 Çelësi i gjeneruar është:", key)
+
+    else:
+        print("Zgjedhje e pavlefshme.")
+        return
+    
+    
 if __name__ == "__main__":
     main()
