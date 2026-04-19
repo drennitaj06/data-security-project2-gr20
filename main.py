@@ -53,8 +53,6 @@ def main():
     print(" Sulmi përfundoi me sukses!")
     
 
-    print(" Duke filluar sulmin ndaj Vigenère cipher (shqip)...")
-
 
 
 if __name__ == "__main__":
