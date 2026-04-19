@@ -54,12 +54,18 @@ def main():
             print("Jep një numër të vlefshëm pozitiv.")
             return
         key = gjenero_celes_te_rastesishem(length)
-        print("🔑 Çelësi i gjeneruar është:", key)
+        print("Çelësi i gjeneruar është:", key)
 
     else:
         print("Zgjedhje e pavlefshme.")
         return
     
+    ciphertext = enkripto(plaintext, key)
+
+    shkruaj_file("data/ciphertext.txt", ciphertext)
+    print("\nCiphertext-i u ruajt në data/ciphertext.txt")
+    print("\nCiphertext:")
+    print(ciphertext)
     
 if __name__ == "__main__":
     main()
