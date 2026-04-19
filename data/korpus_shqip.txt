@@ -1,0 +1,44 @@
+Shqipja është një gjuhë e pasur dhe me shumë përdorim në jetën e përditshme.
+Njerëzit flasin për shkollën, punën, familjen, qytetin, kohën, udhëtimet dhe teknologjinë.
+Kur studiojmë gjuhë ose algoritme, na ndihmon shumë të kemi një korpus të mirë.
+Korpusi duhet të ketë fjali të natyrshme, me fjalë të zakonshme, me folje, emra dhe mbiemra.
+Në tekstet shqiptare shihen shpesh fjalë si një, është, ka, me, në, dhe, për, nga, kjo, ai, ajo.
+Kur bëjmë analizë frekuencore, ne nuk na intereson kuptimi i secilës fjali, por shpërndarja e shkronjave.
+
+Në jetën akademike, studentët lexojnë libra, bëjnë detyra, shkruajnë raporte dhe përgatiten për provime.
+Programimi kërkon durim, logjikë dhe praktikë të vazhdueshme.
+Kur ndeshemi me gabime në kod, ne analizojmë, testojmë dhe rregullojmë hap pas hapi.
+Një program i mirë është i qartë, i qëndrueshëm dhe i organizuar mirë.
+Gjithashtu, një korpus i mirë për kriptanalizë duhet të jetë i madh, i larmishëm dhe i pastër.
+
+Gjuha shqipe ka ritëm të vetin dhe shpesh përdor fjalë shumë të shkurtra.
+Për shembull, lidhëzat dhe parafjalët shfaqen shpesh.
+Në një analizë frekuencore, shkronja e del shumë shpesh, pastaj a, i, n, r, t dhe s.
+Kjo ndihmon shumë kur ne kërkojmë të thyejmë një shifër Vigenère me gjatësi çelësi të njohur.
+Nëse gjatësia e çelësit është e saktë, çdo segment sillet si një shifër Caesar.
+Atëherë mjafton të krahasojmë frekuencat e segmentit me frekuencat e pritshme të gjuhës.
+
+Shumë njerëz përdorin internetin, telefonin, kompjuterin dhe aplikacionet çdo ditë.
+Në universitet, studentët ndjekin ligjërata, bëjnë ushtrime dhe diskutojnë në grupe.
+Disa punojnë në projekte web, disa në sisteme operative, disa në rrjete dhe disa në siguri kibernetike.
+Të gjithë këto tema sjellin tekste me fjalor të përbashkët që mund të ndihmojë në analizë statistike.
+Një korpus i ndërtuar mirë duhet të mos ketë vetëm një temë, por disa tema të ndryshme.
+
+Kur njerëzit shkruajnë shpejt, shpesh përdorin forma të thjeshta dhe fjali të shkurtra.
+Kur shkruajnë më formalisht, përdorin fjali më të gjata dhe më shumë lidhje logjike.
+Në të dy rastet, disa shkronja shfaqen më shpesh se të tjerat.
+Kjo është arsyeja pse kriptanaliza frekuencore funksionon.
+Në praktikë, ne e normalizojmë tekstin, heqim shenjat, heqim hapësirat dhe shikojmë vetëm shkronjat.
+Pastaj llogarisim sa herë shfaqet secila shkronjë dhe e krahasojmë me modelin e gjuhës.
+
+Moti, familja, shkolla, puna, sporti dhe teknologjia janë tema të zakonshme në tekstet shqipe.
+Fjalët e zakonshme përsëriten shpesh, dhe kjo përsëritje krijon model statistikor.
+Kur analizojmë një ciphertext, ne shpresojmë që modeli i segmentit të përputhet me modelin e shqipes pasi të zhvendoset saktë.
+Prandaj kërkimi i çelësit bëhet duke provuar të gjitha zhvendosjet për çdo segment.
+Zhvendosja me rezultatin më të vogël në chi-square merret si kandidat më i mirë.
+
+Një tekst i mirë për korpus duhet të jetë i gjatë, i natyrshëm dhe pa shumë simbole.
+Për këtë arsye, më vonë mund ta zgjerojmë këtë skedar me paragrafë të tjerë nga tekste shqipe.
+Sa më shumë shkronja të ketë korpusi, aq më e saktë bëhet analiza.
+Në kriptografi, detajet e vogla shpesh bëjnë diferencën mes një rezultati të dobët dhe një rezultati të mirë.
+Kjo është arsyeja pse pastërtia e të dhënave është shumë e rëndësishme.
